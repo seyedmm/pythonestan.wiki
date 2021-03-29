@@ -1,1 +1,1 @@
-Welcome to the pythonestan wiki!
+صفحه پیدا نشد!
