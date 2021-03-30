@@ -8,4 +8,6 @@
 [قسمت یکم](https://omigo.ir/r/3k61)
 
 [قسمت دوم](https://omigo.ir/r/3n0w)
+
+[فولدر](https://github.com/seyedmm/pythonestan/tree/main/timer)
 </div>
