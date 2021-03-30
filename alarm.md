@@ -9,5 +9,5 @@
 
 [قسمت دوم](https://omigo.ir/r/3n0w)
 
-[فولدر](https://github.com/seyedmm/pythonestan/tree/main/timer)
+[فولدر](https://github.com/seyedmm/pythonestan/tree/main/alarm)
 </div>
